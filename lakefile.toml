@@ -1,0 +1,10 @@
+name = "lox"
+version = "0.1.0"
+defaultTargets = ["lox"]
+
+[[lean_lib]]
+name = "Lox"
+
+[[lean_exe]]
+name = "lox"
+root = "Main"
