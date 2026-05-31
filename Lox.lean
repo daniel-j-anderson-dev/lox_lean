@@ -1,3 +1,3 @@
--- This module serves as the root of the `Lox` library.
--- Import modules here that should be built as part of the library.
-import Lox.Basic
+import Lox.Lexer
+
+def hello := "world"
